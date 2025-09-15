@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <button id="loginBtn">Bejelentkezés</button>
+        <button id="registerBtn">Regisztrálás</button>
+    </nav>
+
+    <form style="display: none;" id="loginForm" action="">
+        <h1>Bejelentkezés</h1>
+        <div>E-mail</div>
+        <input type="text" name="email" required>
+        <div>Password</div>
+        <input type="password" name="password" required>
+        <button type="submit">Küldés</button>
+
+        <div id="loginError"></div>
+    </form>
+
+    <form style="display: none;" id="registerForm" action="">
+        <h1>Regisztráció</h1>
+        <div>E-mail</div>
+        <input type="text" name="email" required>
+        <div>Password</div>
+        <input type="password" name="password" required>
+        <div>Password again</div>
+        <input type="password" name="passwordAgain" required>
+        <button type="submit">Küldés</button>
+
+        <div id="registerError"></div>
+    </form>
+
+    <script src="./script.js"></script>
+</body>
+</html>
